@@ -1,0 +1,12 @@
+{
+  "certificate_id": "C14",
+  "red3_nonzero_nonidentity_paulis": 9,
+  "red3_trace": [
+    "1",
+    "0"
+  ],
+  "s4_exact_invariant": true,
+  "s4_permutations_verified": 24,
+  "status": "VERIFIED",
+  "title": "Exact S_4 permutation symmetry (24/24 permutations) and 3-qubit marginal audit of G_4^(1/3)"
+}

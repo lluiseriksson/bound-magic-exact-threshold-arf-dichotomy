@@ -1,0 +1,81 @@
+{
+  "case1_margins": [
+    {
+      "d": 1,
+      "excess": 0,
+      "lhs": 18,
+      "rhs": 18
+    },
+    {
+      "d": 2,
+      "excess": 14,
+      "lhs": 50,
+      "rhs": 36
+    },
+    {
+      "d": 3,
+      "excess": 90,
+      "lhs": 162,
+      "rhs": 72
+    },
+    {
+      "d": 4,
+      "excess": 434,
+      "lhs": 578,
+      "rhs": 144
+    },
+    {
+      "d": 5,
+      "excess": 1890,
+      "lhs": 2178,
+      "rhs": 288
+    },
+    {
+      "d": 6,
+      "excess": 7874,
+      "lhs": 8450,
+      "rhs": 576
+    },
+    {
+      "d": 7,
+      "excess": 32130,
+      "lhs": 33282,
+      "rhs": 1152
+    },
+    {
+      "d": 8,
+      "excess": 129794,
+      "lhs": 132098,
+      "rhs": 2304
+    },
+    {
+      "d": 9,
+      "excess": 521730,
+      "lhs": 526338,
+      "rhs": 4608
+    },
+    {
+      "d": 10,
+      "excess": 2092034,
+      "lhs": 2101250,
+      "rhs": 9216
+    },
+    {
+      "d": 11,
+      "excess": 8378370,
+      "lhs": 8396802,
+      "rhs": 18432
+    },
+    {
+      "d": 12,
+      "excess": 33533954,
+      "lhs": 33570818,
+      "rhs": 36864
+    }
+  ],
+  "case2_exact_margin_factor": "1/2",
+  "certificate_id": "C15",
+  "status": "VERIFIED",
+  "title": "Exact integer verification of universal odd-k witness margins and Z[i] norm-2 phase rigidity",
+  "zi_norm2_elements_checked": 4
+}

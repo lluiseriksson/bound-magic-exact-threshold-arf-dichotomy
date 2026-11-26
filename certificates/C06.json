@@ -1,0 +1,64 @@
+{
+  "certificate_id": "C06",
+  "orbit_psd_results": [
+    {
+      "all_psd": true,
+      "channels_checked": 192,
+      "facet_orbit": "F1_Eq22_7x1",
+      "min_realified_rank": 6,
+      "tight_boundary_channels": 192
+    },
+    {
+      "all_psd": true,
+      "channels_checked": 192,
+      "facet_orbit": "F2_Row1_5x1",
+      "min_realified_rank": 8,
+      "tight_boundary_channels": 0
+    },
+    {
+      "all_psd": true,
+      "channels_checked": 192,
+      "facet_orbit": "F3_Row2_2x1_10x1_2",
+      "min_realified_rank": 8,
+      "tight_boundary_channels": 0
+    },
+    {
+      "all_psd": true,
+      "channels_checked": 192,
+      "facet_orbit": "F4_Row3_2x1_8x1_2",
+      "min_realified_rank": 8,
+      "tight_boundary_channels": 0
+    },
+    {
+      "all_psd": true,
+      "channels_checked": 192,
+      "facet_orbit": "F5_Row4_3x1_6x1_2",
+      "min_realified_rank": 6,
+      "tight_boundary_channels": 64
+    },
+    {
+      "all_psd": true,
+      "channels_checked": 192,
+      "facet_orbit": "F6_Row5_10x1_2",
+      "min_realified_rank": 8,
+      "tight_boundary_channels": 0
+    },
+    {
+      "all_psd": true,
+      "channels_checked": 192,
+      "facet_orbit": "F7_Row6_1_6x2_3_6x1_3",
+      "min_realified_rank": 8,
+      "tight_boundary_channels": 0
+    },
+    {
+      "all_psd": true,
+      "channels_checked": 192,
+      "facet_orbit": "F8_Row7_5x3_4_5x1_2_5x1_4",
+      "min_realified_rank": 8,
+      "tight_boundary_channels": 0
+    }
+  ],
+  "status": "VERIFIED",
+  "title": "Unconditional zero-float proof of B_2 = STAB_2 via 1,536 exact 8x8 LDL^T PSD certifications of I - E(A_j) >= 0",
+  "total_matrices_certified_psd": 1536
+}

@@ -1,0 +1,25 @@
+{
+  "c5_nonidentity_l1_norm": "5",
+  "certificate_id": "C04",
+  "eb2_cauchy_schwarz_ceiling": "3",
+  "status": "VERIFIED",
+  "supp_p": [
+    "II",
+    "IY",
+    "YI",
+    "YX",
+    "ZI",
+    "ZZ"
+  ],
+  "supp_p_size": 6,
+  "supp_q": [
+    "IZ",
+    "XX",
+    "YI",
+    "ZI",
+    "ZX",
+    "ZZ"
+  ],
+  "supp_q_size": 6,
+  "title": "Strict separation EB_2 subsetneq PPT_2: C_5 channel has ||lambda||_1 = 5 > 3 and rank-6 PPT Choi state"
+}

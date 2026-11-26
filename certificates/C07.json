@@ -1,0 +1,8 @@
+{
+  "certificate_id": "C07",
+  "minimum_expectation": "0",
+  "stab3_vertices_checked": 1080,
+  "status": "VERIFIED",
+  "tight_zero_vertices": 224,
+  "title": "Exact exhaustive Q(i) certification of universal witness W_3 >= 0 across all 1,080 pure STAB_3 vertices"
+}

@@ -1,0 +1,6 @@
+name = "BoundMagicSharp"
+version = "0.1.0"
+defaultTargets = ["BoundMagicSharp"]
+
+[[lean_lib]]
+name = "BoundMagicSharp"

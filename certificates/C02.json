@@ -1,0 +1,33 @@
+{
+  "c5_neg5_eigenvalues": [
+    "XI",
+    "XX",
+    "XZ",
+    "YZ",
+    "ZX"
+  ],
+  "c5_support": [
+    "II",
+    "IY",
+    "YI",
+    "YX",
+    "ZI",
+    "ZZ"
+  ],
+  "certificate_id": "C02",
+  "orbit1_aut_ppt2_suborbits": [
+    24,
+    36
+  ],
+  "orbit1_count": 60,
+  "orbit1_pcl2_transitive": true,
+  "orbit2_aut_ppt2_suborbits": [
+    192
+  ],
+  "orbit2_count": 192,
+  "orbit2_pcl2_stabilizer_order": 60,
+  "orbit2_pcl2_transitive": true,
+  "status": "VERIFIED",
+  "title": "Exact 252-vertex PPT_2 classification: 60 stabilizer-dephasing + 192 C_5 bound-entangled",
+  "total_vertices": 252
+}

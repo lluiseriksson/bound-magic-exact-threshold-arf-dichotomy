@@ -1,0 +1,36 @@
+{
+  "certificate_id": "C12",
+  "delta_crit_4_bracket": [
+    "542893218813/1062500000000",
+    "1085786437627/2125000000000"
+  ],
+  "delta_crit_4_qs2": [
+    "20/17",
+    "-8/17"
+  ],
+  "delta_test": "1/3",
+  "exact_rank_G4_one_third": 16,
+  "max_nonidentity_pauli_achiever": "ZZZZ",
+  "max_nonidentity_pauli_expectation": [
+    "2/3",
+    "0"
+  ],
+  "status": "VERIFIED",
+  "title": "Exact 16x16 Q(sqrt(2)) direct matrix verification of irreducible full-rank even-n=4 bound-magic state G_4^(1/3)",
+  "tr_W4_F4_qs2": [
+    "1/8",
+    "-5/64"
+  ],
+  "tr_W4_FZ_qs2": [
+    "1/4",
+    "-3/16"
+  ],
+  "tr_W4_G4_one_third_bracket": [
+    "-506096654423/96000000000000",
+    "-1012193308817/192000000000000"
+  ],
+  "tr_W4_G4_one_third_qs2": [
+    "5/24",
+    "-29/192"
+  ]
+}

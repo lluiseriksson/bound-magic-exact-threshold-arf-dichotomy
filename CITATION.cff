@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or manuscript, please cite it using the metadata below."
+title: "Exact Extremal Geometry of Two-Qubit PPT Pauli Channels, Arf-Invariant Parity Dichotomy, and Irreducible Even-Qubit Bound Magic"
+authors:
+  - family-names: "Eriksson"
+    given-names: "Lluis"
+version: "1.0.0"
+date-released: "2026-11-26"
+license: "MIT"
+repository-code: "https://github.com/lluiseriksson/bound-magic-exact-threshold-arf-dichotomy"

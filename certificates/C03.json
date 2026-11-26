@@ -1,0 +1,27 @@
+{
+  "aut_ppt2_orbit_reps_checked": 3,
+  "certificate_id": "C03",
+  "rep_reports": [
+    {
+      "all_neighbors_in_V252": true,
+      "exact_extreme_rays_of_tangent_cone": 136,
+      "in_orbit": "Orbit1",
+      "tight_inequalities": 24
+    },
+    {
+      "all_neighbors_in_V252": true,
+      "exact_extreme_rays_of_tangent_cone": 136,
+      "in_orbit": "Orbit1",
+      "tight_inequalities": 24
+    },
+    {
+      "all_neighbors_in_V252": true,
+      "exact_extreme_rays_of_tangent_cone": 70,
+      "in_orbit": "Orbit2",
+      "tight_inequalities": 20
+    }
+  ],
+  "status": "VERIFIED",
+  "title": "Unconditional zero-float Motzkin-Burger Balinski completeness proof that PPT_2 = conv(V_252)",
+  "total_certified_vertices": 252
+}

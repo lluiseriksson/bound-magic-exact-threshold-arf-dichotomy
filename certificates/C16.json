@@ -1,0 +1,8 @@
+{
+  "audited_file": "verify_paper105.py",
+  "certificate_id": "C16",
+  "passed": true,
+  "status": "VERIFIED",
+  "title": "AST zero-float self-audit of verification/verify_paper105.py",
+  "violations": []
+}

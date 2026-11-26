@@ -1,0 +1,12 @@
+{
+  "arf0_states_count": 280,
+  "arf1_states_count": 168,
+  "certificate_id": "C10",
+  "exact_matrix_equality_phi_minus_equals_arf1_avg": true,
+  "exact_matrix_equality_phi_plus_equals_arf0_avg": true,
+  "flag_paulis_count": 105,
+  "invertible_alternating_forms": 28,
+  "n": 4,
+  "status": "VERIFIED",
+  "title": "Exact Arf-invariant collapse of F_4(|phi_+-><phi_+-|) into STAB_4 (280 Arf-0 and 168 Arf-1 states)"
+}

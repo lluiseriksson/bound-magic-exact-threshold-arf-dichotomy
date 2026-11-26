@@ -1,0 +1,9 @@
+{
+  "aut_ppt2_order": 1152,
+  "certificate_id": "C01",
+  "lagrangian_subgroups": 15,
+  "pcl2_order": 11520,
+  "stab2_vertices_count": 60,
+  "status": "VERIFIED",
+  "title": "Exact PCl_2 group (order 11520), Aut(PPT_2) real-Clifford subgroup, and 60 pure STAB_2 vertices"
+}
